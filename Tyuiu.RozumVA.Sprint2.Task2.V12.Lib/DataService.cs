@@ -1,6 +1,8 @@
-﻿namespace Tyuiu.RozumVA.Sprint2.Task2.V12.Lib
+﻿using tyuiu.cources.programming.interfaces.Sprint2;
+
+namespace Tyuiu.RozumVA.Sprint2.Task2.V12.Lib
 {
-    public class DataService
+    public class DataService : ISprint2Task2V12
     {
         public bool CheckDotInShadedArea(int x, int y)
         {
