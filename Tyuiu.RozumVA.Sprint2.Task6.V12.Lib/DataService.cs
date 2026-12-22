@@ -8,7 +8,7 @@ namespace Tyuiu.RozumVA.Sprint2.Task6.V12.Lib
         {
             if (n > 1)
             {
-                return $"{g}.{m}.{n - 1}";
+                return $"{n - 1:D2}.{m:D2}.{g}";
             }
 
             int prevMonth = m == 1 ? 12 : m - 1;
@@ -22,7 +22,7 @@ namespace Tyuiu.RozumVA.Sprint2.Task6.V12.Lib
                 _ => throw new ArgumentException($"Некорректный месяц: {m}")
             };
 
-            return $"{prevYear}.{prevMonth}.{daysInPrevMonth}";
+            return $"{daysInPrevMonth:D2}.{prevMonth:D2}.{prevYear}";
         }
     }
 }

@@ -11,9 +11,9 @@ namespace Tyuiu.RozumVA.Sprint2.Task6.V12.Test
         {
             DataService ds = new DataService();
 
-            Assert.AreEqual("2024.3.9", ds.FindDateOfPreviousDay(2024, 3, 10));
-            Assert.AreEqual("2024.2.29", ds.FindDateOfPreviousDay(2024, 3, 1));
-            Assert.AreEqual("2023.12.31", ds.FindDateOfPreviousDay(2024, 1, 1));
+            Assert.AreEqual("07.09.2024", ds.FindDateOfPreviousDay(2024, 9, 8));
+            Assert.AreEqual("29.02.2024", ds.FindDateOfPreviousDay(2024, 3, 1));
+            Assert.AreEqual("31.12.2023", ds.FindDateOfPreviousDay(2024, 1, 1));
         }
     }
 }
